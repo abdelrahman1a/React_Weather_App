@@ -7,8 +7,9 @@ The app also supports **localization (i18n)** for multi-language support (Arabic
 
 ## 🔗 Live Demo
 
-👉 **Live Preview:**  
-https://magnificent-narwhal-0a160c.netlify.app/
+## 🚀 Live Demo
+
+[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen?style=for-the-badge&logo=netlify)](https://hilarious-brioche-8d52f9.netlify.app/)
 
 ---
 
